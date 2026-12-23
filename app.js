@@ -13,5 +13,7 @@ app.use(express.static(path.join(import.meta.dirname, "src", "public")));
 app.get("/", (req, res) => {
   res.sendFile(path.join(import.meta.dirname, "src", "public", "index.html"));
 });
-
+app.get("/", (req, res) => {
+  res.send("CourseHub Server is Running!");
+});
 export default app;
