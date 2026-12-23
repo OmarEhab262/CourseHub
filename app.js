@@ -8,12 +8,6 @@ app.use(express.json());
 
 app.use("/api/courses", routerCourses);
 
-app.use(express.static(path.join(import.meta.dirname, "src", "public")));
+app.use(express.static(path.join(import.meta.dirname, "public")));
 
-app.get("/", (req, res) => {
-  res.sendFile(path.join(import.meta.dirname, "src", "public", "index.html"));
-});
-app.get("/", (req, res) => {
-  res.send("CourseHub Server is Running!");
-});
 export default app;
