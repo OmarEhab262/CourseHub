@@ -8,10 +8,12 @@ app.use(express.json());
 
 app.use("/api/courses", routerCourses);
 
-app.use(express.static(path.join(import.meta.dirname, "public")));
+const publicPath = path.join(import.meta.dirname, "public");
+
+app.use(express.static(publicPath));
 
 app.get("/", (req, res) => {
-  res.sendFile(path.join(import.meta.dirname, "public", "index.html"));
+  res.sendFile(path.join(publicPath, "index.html"));
 });
 
 export default app;
