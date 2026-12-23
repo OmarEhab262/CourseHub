@@ -29,7 +29,7 @@ I built this project to practice backend development with Node.js and Express.js
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/OmarEhab262/CourseHub.git
 cd coursehub
 ```
 
