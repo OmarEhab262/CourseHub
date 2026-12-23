@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:3000/api/courses";
-
+const API_URL = "/api/courses";
 // DOM Elements
 const getCoursesBtn = document.querySelector("#getCoursesBtn");
 const addCourseForm = document.querySelector("#addCourseForm");
